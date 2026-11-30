@@ -5,11 +5,11 @@
 #define DHTPIN D4
 #define DHTTYPE DHT22
 
-const char* ssid = "XXXXX";
-const char* password = "XXXXX";
+const char* ssid = "xxxxxxx";
+const char* password = "xxxxxxxx";
 
-unsigned long channelID = 3601183;
-const char* apiKey = "Q4UE0O17XXXXXXXX";
+unsigned long channelID = yyyyyy;
+const char* apiKey = "yyyyyyyyyy";
 
 WiFiClient client;
 DHT dht(DHTPIN, DHTTYPE);
