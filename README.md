@@ -40,7 +40,7 @@ Refer to the uploaded output screenshots.
 
 ## 8. Live Project Links
 
-Mocksy Simulation: https://mokxi.com/p/XefQPkJSK-tStmfP?utm_source=share&utm_medium=link&ref=_B7bHPyDAsdaGsJusMgXKy73ps6xv0uNBE6RKoAD37EzkMv-uCIfIH8
+Mokxi Simulation: https://mokxi.com/p/XefQPkJSK-tStmfP?utm_source=share&utm_medium=link&ref=_B7bHPyDAsdaGsJusMgXKy73ps6xv0uNBE6RKoAD37EzkMv-uCIfIH8
 
 ## 9. Source Code
 The complete source code is available in this repository.
